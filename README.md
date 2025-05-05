@@ -1,4 +1,4 @@
-# hiawk
+# textBaker
 
 日本で Vue.js を使っている企業の一覧です！\
 [CONTRIBUTING.md](CONTRIBUTING.md) を参照して、企業情報を追加してください！PR お待ちしています！
